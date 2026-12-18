@@ -1,0 +1,44 @@
+/* Additions for Aleshinloye Yusuf's portfolio (on top of the vCard template) */
+
+.avatar-box img { border-radius: inherit; }
+
+.project-text {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin-left: 10px;
+  margin-top: 6px;
+}
+
+.project-item > a[data-no-link] { cursor: default; }
+
+.tools-card { padding: 20px; display: grid; gap: 12px; }
+.tools-card .h5 { color: var(--white-2); }
+
+.tool-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tool-chips li {
+  color: var(--light-gray);
+  font-size: var(--fs-7);
+  background: var(--eerie-black-1);
+  border: 1px solid var(--jet);
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.site-footer {
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  text-align: center;
+  padding: 10px 0 30px;
+}
+
+.site-footer a { color: var(--orange-yellow-crayola); }
+
+a:focus-visible, button:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 3px; }
